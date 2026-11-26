@@ -25,6 +25,14 @@ The connection is read-only. Claude cannot record transactions, change your sett
 
 You need an Odyn account with at least one portfolio. Create one at [odyn.app](https://odyn.app).
 
+## Install in Claude Code
+
+```
+/plugin install odyn --marketplace odyn-app/odyn-claude-plugin
+```
+
+Then run `/mcp`, select odyn and choose Authenticate to sign in with your Odyn account.
+
 ## Questions to try
 
 - Which portfolios do I have in Odyn, and which one is my default?
