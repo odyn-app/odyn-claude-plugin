@@ -1,8 +1,8 @@
 {
   "name": "odyn",
   "displayName": "Odyn",
-  "version": "1.0.0",
-  "description": "Track your Net Worth and everything that moves it. Ask Claude about what you own, owe, earn, and spend in Odyn, with read-only access you approve.",
+  "version": "1.0.1",
+  "description": "The operating system for your wealth. Ask Claude about everything you own, owe, earn, and spend in Odyn, with read-only access you approve.",
   "author": {
     "name": "Odyn",
     "email": "support@odyn.app",

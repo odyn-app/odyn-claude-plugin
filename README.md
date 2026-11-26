@@ -1,6 +1,6 @@
 # Odyn for Claude
 
-Odyn is the operating system for your wealth: an AI-native platform with a 360° view of everything you own, owe, earn, and spend. This plugin connects Claude to your Odyn account, so you can ask about your wealth in your own words.
+Odyn is the operating system for your wealth: an AI-native platform that brings everything you own, owe, earn, and spend into one private place. It shows where you stand, how it moves, and how far it can carry you. This plugin connects Claude to your Odyn account, so you can ask about your wealth in your own words.
 
 ## What Claude can do
 
@@ -14,7 +14,7 @@ Odyn is the operating system for your wealth: an AI-native platform with a 360°
 - Look up closing prices for tickers, including ones you do not hold.
 - Explain how Odyn works and how it calculates each metric, using the Odyn documentation.
 
-The connection is read-only. Claude cannot record transactions, change your settings, place trades or move money through Odyn, and its answers are information, not investment advice.
+Clarity, not advice. The connection is read-only: Claude cannot record transactions, change your settings, place trades or move money through Odyn, and its answers are information, not investment advice.
 
 ## What is inside
 
