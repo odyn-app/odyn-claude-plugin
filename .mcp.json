@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "odyn": {
+      "type": "http",
+      "url": "https://my.odyn.app/mcp"
+    }
+  }
+}

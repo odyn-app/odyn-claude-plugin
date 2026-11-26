@@ -1,0 +1,20 @@
+{
+  "name": "odyn",
+  "displayName": "Odyn",
+  "version": "1.0.0",
+  "description": "Track your Net Worth and everything that moves it. Ask Claude about what you own, owe, earn, and spend in Odyn, with read-only access you approve.",
+  "author": {
+    "name": "Odyn",
+    "email": "support@odyn.app",
+    "url": "https://odyn.app"
+  },
+  "homepage": "https://odyn.app/claude",
+  "repository": "https://github.com/odyn-app/odyn-claude-plugin",
+  "license": "MIT",
+  "keywords": ["wealth", "net worth", "portfolio", "cash flow", "personal finance", "performance"],
+  "icon": "./assets/odyn-icon.png",
+  "documentationUrl": "https://odyn.app/claude",
+  "supportUrl": "https://odyn.app/claude#support",
+  "privacyPolicyUrl": "https://odyn.app/privacy",
+  "termsOfServiceUrl": "https://odyn.app/terms"
+}
